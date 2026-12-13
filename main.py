@@ -6,6 +6,7 @@ def show_menu():
     print("4 — деление")
     print("5 — среднее списка")
     print("6 — выход")
+    print("7 — помощь")
 
 
 def read_float(prompt):
@@ -110,3 +111,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    elif choice == "6":
+    print("Этот калькулятор умеет складывать, вычитать, умножать и делить числа.")
