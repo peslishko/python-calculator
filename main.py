@@ -12,7 +12,7 @@ def read_float(prompt):
     while True:
         raw = input(prompt).strip().replace(",", ".")
         if not raw:
-            print("Ошибка: пустой ввод. Введите число.")
+            print("Ошибка! Вы ничего не ввели.")
             continue
         try:
             return float(raw)
